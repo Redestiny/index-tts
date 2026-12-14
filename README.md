@@ -179,6 +179,11 @@ uv run webui.py --version 2 --model_dir ./checkpoints_2
 
 Open your browser and visit `http://127.0.0.1:7860` to see the demo.
 
+After synthesis, click the download icon in the upper-right corner of the
+**Synthesis Result** player to save the WAV file. If the icon is missing,
+look for `outputs/spk_<timestamp>.wav` in the directory where you started
+`webui.py`. For a remote WebUI, that directory is on the server.
+
 You can adjust the settings to enable BF16 (IndexTTS-2.5) / FP16 (IndexTTS-2)
 inference (lower VRAM usage), DeepSpeed acceleration, compiled CUDA kernels for
 speed, etc. All available options can be seen via:

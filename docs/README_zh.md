@@ -168,6 +168,10 @@ uv run webui.py --version 2 --model_dir ./checkpoints_2
 
 浏览器访问 `http://127.0.0.1:7860` 查看演示。
 
+合成完成后，点击「生成结果」播放器右上角的下载图标即可保存 WAV 文件。
+如果看不到图标，可在启动 `webui.py` 的目录下找到 `outputs/spk_<timestamp>.wav`。
+如果使用的是远程 WebUI，该文件保存在服务器上。
+
 可通过命令行参数开启 BF16（IndexTTS-2.5）/ FP16（IndexTTS-2）推理（降低显存占用）、
 DeepSpeed 加速、CUDA 内核编译加速等。运行以下命令查看所有可用选项：
 
